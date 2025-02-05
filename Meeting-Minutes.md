@@ -1,0 +1,31 @@
+# First Meeting Notes
+- Team Introduction
+- Met with Project Manager(Samuel)
+- Got familiar with Git and Github
+
+# Second Meeting Notes
+**Date:** Tue Feb 4, 2025
+**Attendees:** All members attended  
+**Topic:** Overview of Project Part 2 Requirements  
+
+## Discussion Summary:
+
+### Project Scope:
+- Reviewed the requirements for Part 2, including backlog refinement, UI prototyping, and object-oriented analysis.  
+- Discussed the importance of maintaining updated documentation and tracking progress in GitHub.  
+
+### Key Deliverables:
+- Create a **product backlog** with user stories, estimated story points, and risk levels.  
+- Design **UI mockups and storyboard sequences** using Figma.  
+- Perform **object-oriented analysis** using CRC cards.  
+- Ensure consistent use of GitHub for issue tracking, file sharing, and meeting documentation.  
+
+### Expectations:
+- At least **40% of backlog issues** should be planned for completion by the halfway checkpoint.  
+- Meeting notes (including those with TAs) must be documented in the project Wiki.  
+- Diagrams should be professionally formatted and embedded in the Wiki.  
+
+## Next Steps:
+- Assign tasks for backlog creation, UI design, and object-oriented analysis.  
+- Set up a plan for regular team check-ins and documentation.  
+- Reach out to the TA for clarification if needed.  

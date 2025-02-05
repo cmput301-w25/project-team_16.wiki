@@ -1,3 +1,0 @@
--Team Introduction
--Met with Project Manager(Samuel)
--Got familiar with Git and Github
