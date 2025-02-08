@@ -1,4 +1,4 @@
-# Class Name
+# Mood
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
