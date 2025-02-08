@@ -61,15 +61,16 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Allow adding, editing and deleting mood events while offline | - MoodEvent |
+| - sync changes when connection reestablished | - Firebase DB |
 
 # Firebase DB 
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Store and retrieve all user and mood event data | - MoodEvent |
+| - Handle permissions for mood sharing | - MoodSharing |
+| - sync offline changes | - OfflineSync |
+
+- *Firebase could be trivial and integrated into other classes instead
 
