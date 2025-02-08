@@ -5,15 +5,15 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Store essential event details (emotional state, date and time))| - Mood History |
-| - Include optional event details (trigger, social situation, photo) | -  |
-| - Includes methods for adding, deleting and editing a mood event| - Collaborator 3 |
+| - Store essential event details (emotional state, date and time, textual explanation))| - Mood History |
+| - Include optional event details (trigger, social situation, photo) | - UserProfile |
+| - Includes methods for adding, deleting and editing a mood event| - MoodHistory |
 
 # MoodHistory
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
+| - Shows all  | - MoodEvent |
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
@@ -37,7 +37,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 1 | - MoodEvent |
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
@@ -45,7 +45,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 1 | - MoodEvent |
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
@@ -53,7 +53,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 1 | - MoodEvent |
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
@@ -61,15 +61,15 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 1 | - MoodEvent |
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-# Firebase DB
+# Firebase DB 
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 1 | - MoodEvent |
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
