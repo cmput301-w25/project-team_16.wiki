@@ -1,5 +1,7 @@
 CRCs are WIP as deliberation should be held for what CRCs could be merged or separated, added or deleted.
 ---
+- * indicates points of contention, higher thinking could effect what CRCs stay or not
+
 
 # MoodEvent
 
@@ -32,6 +34,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Store unique username | - MoodEvent |
 | - Maintain list of followers | - MoodFollowing |
 | - Manage following permissions | - MoodSharing |
+- *MoodFollowing and MoodSharing could be implemented into UserProfile
 
 # MoodFollowing
 
@@ -45,17 +48,15 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Allow users to  | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Allow users to request permission to follow others | - UserProfile |
+| - Grant or deny follow requests | - MoodFollowing |
 
 # MapView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Display mood events on the map | - MoodEvent |
+| - Accepts and displays filtered mood events for both user and following mood events| - MoodFilter |
 
 # OfflineSync
 
