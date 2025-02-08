@@ -8,6 +8,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Store essential event details (emotional state, date and time, textual explanation))| - Mood History |
 | - Include optional event details (trigger, social situation, photo) | - UserProfile |
 | - Includes methods for adding, deleting and editing a mood event| - MoodHistory |
+| | -MapView |
 
 # MoodHistory
 
@@ -29,23 +30,23 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Store unique username | - MoodEvent |
+| - Maintain list of followers | - MoodFollowing |
+| - Manage following permissions | - MoodSharing |
 
 # MoodFollowing
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Track most recent mood events of followed users | - MoodEvent |
+| - Manage list of followed users | - UserProfile |
+| - Support filtering of followed users mood events | - MoodFilter |
 
 # MoodSharing
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
+| - Allow users to  | - MoodEvent |
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
