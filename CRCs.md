@@ -13,17 +13,17 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Shows all  | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Shows previous mood events in a list  | - MoodEvent |
+| - Shown in reverse chronological order | - UserProfile |
+| - Ability to filter by date, emotional state or keyword | - MoodFilter |
 
 # MoodFilter
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - MoodEvent |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Filter mood events by date, emotional state or keyword | - MoodEvent |
+| - Filter following list by the same criteria | - MoodHistory |
+| - Supports map-based filtering for user and following | - MapView |
 
 # UserProfile
 
