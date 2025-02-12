@@ -39,7 +39,10 @@
 
 ### Key Deliverables:  
 
-- Spread plan creation to assign each group member to something to do.
+Suggestions from Sam:
+- Need a spread plan to assign each group member to something to do and keep track of progress.
+- Add more detail to our UI mock-up.
+- On wiki have links to what we need to hand in (Figma link)
 
 ## Next Steps:
 
