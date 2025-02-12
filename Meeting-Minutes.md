@@ -39,6 +39,10 @@
 
 ### Key Deliverables:  
 
-Begin to think about what each member will code
+- Spread plan creation to assign each group member to something to do.
 
-Spread plan creation to assign each group member to something to do.
+## Next Steps:
+
+- Each member needs to have an idea of what they will start coding for project part 3.
+
+
