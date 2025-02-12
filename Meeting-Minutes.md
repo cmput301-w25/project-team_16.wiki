@@ -10,7 +10,7 @@
 
 # Third Meeting Notes
 **Date:** Tue Feb 11th, 2025
-**Attendees:** All members attended
+**Attendees:** All members attended  
 **Topic:** Review project part 2 requirements 
 
 ## Discussion Summary:
