@@ -34,4 +34,11 @@
 **Date:** Tue Feb 11th, 2025
 **Attendees:** All members attended  
 **Topic:** Review project part 2 requirements  
+
+## Discussion Summary:  
+
+### Key Deliverables:  
+
+Begin to think about what each member will code
+
 Spread plan creation to assign each group member to something to do.
