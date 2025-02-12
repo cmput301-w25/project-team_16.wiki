@@ -8,12 +8,6 @@
 **Attendees:** All members attended  
 **Topic:** Overview of Project Part 2 Requirements  
 
-# Third Meeting Notes
-**Date:** Tue Feb 11th, 2025
-**Attendees:** All members attended  
-**Topic:** Review project part 2 requirements  
-Spread plan creation to assign each group member to something to do.
-
 ## Discussion Summary:
 
 ### Project Scope:
@@ -35,3 +29,9 @@ Spread plan creation to assign each group member to something to do.
 - Assign tasks for backlog creation, UI design, and object-oriented analysis.  
 - Set up a plan for regular team check-ins and documentation.  
 - Reach out to the TA for clarification if needed.  
+
+# Third Meeting Notes
+**Date:** Tue Feb 11th, 2025
+**Attendees:** All members attended  
+**Topic:** Review project part 2 requirements  
+Spread plan creation to assign each group member to something to do.
