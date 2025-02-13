@@ -40,12 +40,13 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Retrieve mood events of followed users in reverse-chronological order | - FirebaseDB |
+| - Use current user's username to access their mood filter/s | - UserProfile |
 | - Update user's filter in order to solely display mood events that occurred within the past week | - MoodFilter |
 | - Update user's filter in order to solely display mood events that contain a specific emotional state | - MoodFilter |
 | - Update user's filter in order to solely display mood events that contain the keyword inside of the trigger | - MoodFilter |
-| - Display recent mood events from followed users based on the user’s edited filter properties | - MoodFilter |
+| - Retrieve mood events of followed users in reverse-chronological order | - FirebaseDB |
 | - Save any changes to the user’s filter to the database | - FirebaseDB |
+| - Display recent mood events from followed users, based on the user’s edited filter properties and the retrieved data | - MoodFilter |
 
 ## SearchUsersView
 
