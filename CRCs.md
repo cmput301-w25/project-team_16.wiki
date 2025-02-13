@@ -40,9 +40,12 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Retrieve mood events of followed users in reverse-chronological order | - FirebaseDB |
+| - Update user's filter in order to solely display mood events that occurred within the past week | - MoodFilter |
+| - Update user's filter in order to solely display mood events that contain a specific emotional state | - MoodFilter |
+| - Update user's filter in order to solely display mood events that contain the keyword inside of the trigger | - MoodFilter |
+| - Display recent mood events from followed users based on the user’s edited filter properties | - MoodFilter |
+| - Save any changes to the user’s filter to the database | - FirebaseDB |
 
 ## SearchUsersView
 
