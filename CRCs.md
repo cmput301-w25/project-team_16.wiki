@@ -3,73 +3,160 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 - * indicates points of contention, higher thinking could effect what CRCs stay or not
 
 
-# MoodEvent
+#Model Classes
+
+##MoodEvent
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
 | - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
 
-# MoodHistory
-
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Shows previous mood events in a list  | - MoodEvent |
-| - Shown in reverse chronological order | - UserProfile |
-| - Ability to filter by date, emotional state or keyword | - MoodFilter |
-
-# MoodFilter
+##UserProfile
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Filter mood events by date, emotional state or keyword | - MoodEvent |
-| - Filter following list by the same criteria | - MoodHistory |
-| - Supports map-based filtering for user and following | - MapView |
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
 
-# UserProfile
-
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Store unique username | - MoodEvent |
-| - Maintain list of followers | - MoodFollowing |
-| - Manage following permissions | - MoodSharing |
-- *MoodFollowing and MoodSharing could be implemented into UserProfile
-
-# MoodFollowing
+##MoodFilter
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Track most recent mood events of followed users | - MoodEvent |
-| - Manage list of followed users | - UserProfile |
-| - Support filtering of followed users mood events | - MoodFilter |
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
 
-# MoodSharing
+#Firebase Database
 
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Allow users to request permission to follow others | - UserProfile |
-| - Grant or deny follow requests | - MoodFollowing |
-
-# MapView
+##FirebaseDB
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Display mood events on the map | - MoodEvent |
-| - Accepts and displays filtered mood events for both user and following mood events| - MoodFilter |
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
 
-# OfflineSync
+#UI Views
 
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Allow adding, editing and deleting mood events while offline | - MoodEvent |
-| - sync changes when connection reestablished | - Firebase DB |
-
-# Firebase DB 
+##FeedView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Store and retrieve all user and mood event data | - MoodEvent |
-| - Handle permissions for mood sharing | - MoodSharing |
-| - sync offline changes | - OfflineSync |
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
 
-- *Firebase could be trivial and integrated into other classes instead
+##SearchUsersView
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##AddMoodView
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##MapView
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##ProfileView
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##AddPhotoDialog
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##LoginView
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##SignUpView
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##ResetPasswordView
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+#UI Components
+
+##MoodArrayAdapter
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##ImageUploader
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##LocationService
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+#Misc
+
+##OfflineSyncService
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+##DateUtils (might not need this)
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+
+
 
