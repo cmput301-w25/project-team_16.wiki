@@ -1,8 +1,3 @@
-CRCs are WIP as deliberation should be held for what CRCs could be merged or separated, added or deleted.
----
-- * indicates points of contention, higher thinking could effect what CRCs stay or not
-
-
 # Model Classes
 
 ## MoodEvent
