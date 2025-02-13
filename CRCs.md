@@ -52,10 +52,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Retrieve other users from the database to display and recommend to the current user (based on whether they post similar moods? I’m not too sure about this yet.) | - FirebaseDB |
+| - Retrieve other users from the database to display and recommend to the current user | - FirebaseDB |
 | - Display users with usernames that contain the search keyword/characters | - FirebaseDB |
-| - Update the user’s list of pending follow requests when the follow button is clicked | - UserProfile |
-| - Update a user’s list of followers when the unfollow button is clicked | - UserProfile |
+| - Update the user’s list of pending follow requests when the follow button is clicked, as well as the pending requests list of the user who was requested to be followed | - UserProfile |
+| - Update a user’s list of followers when the unfollow button is clicked, as well as the unfollowed user's following list | - UserProfile |
 | - Save any changes to any user to the database | - FirebaseDB |
 | - Create a new view for a user's profile if the current user clicks on them | - ProfileView |
 
