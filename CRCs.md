@@ -3,17 +3,9 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 - * indicates points of contention, higher thinking could effect what CRCs stay or not
 
 
-#Model Classes
+# Model Classes
 
-##MoodEvent
-
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
-
-##UserProfile
+## MoodEvent
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -21,7 +13,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##MoodFilter
+## UserProfile
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -29,9 +21,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-#Firebase Database
-
-##FirebaseDB
+## MoodFilter
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -39,17 +29,9 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-#UI Views
+# Firebase Database
 
-##FeedView
-
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
-
-##SearchUsersView
+## FirebaseDB
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -57,7 +39,9 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##AddMoodView
+# UI Views
+
+## FeedView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -65,7 +49,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##MapView
+## SearchUsersView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -73,7 +57,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##ProfileView
+## AddMoodView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -81,7 +65,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##AddPhotoDialog
+## MapView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -89,7 +73,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##LoginView
+## ProfileView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -97,7 +81,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##SignUpView
+## AddPhotoDialog
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -105,7 +89,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##ResetPasswordView
+## LoginView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -113,9 +97,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-#UI Components
-
-##MoodArrayAdapter
+## SignUpView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -123,7 +105,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##ImageUploader
+## ResetPasswordView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -131,7 +113,9 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##LocationService
+# UI Components
+
+## MoodArrayAdapter
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -139,9 +123,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-#Misc
-
-##OfflineSyncService
+## ImageUploader
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
@@ -149,7 +131,25 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
-##DateUtils (might not need this)
+## LocationService
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+# Misc
+
+## OfflineSyncService
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Responsibility 1 | - Collaborator 1 |
+| - Responsibility 2 | - Collaborator 2 |
+| - Responsibility 3 | - Collaborator 3 |
+
+## DateUtils (might not need this)
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
