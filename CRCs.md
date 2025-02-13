@@ -7,9 +7,7 @@ CRCs are WIP as deliberation should be held for what CRCs could be merged or sep
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Store essential event details (emotional state, date and time, textual explanation))| - Mood History |
-| - Include optional event details (trigger, social situation, photo) | - UserProfile |
-| - Includes methods for adding, deleting and editing a mood event| - MoodHistory |
+| - Responsibility 1 | - Collaborator 1 |
 
 # MoodHistory
 
