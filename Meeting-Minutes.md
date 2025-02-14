@@ -40,9 +40,9 @@
 ### Key Deliverables:  
 
 Suggestions from Sam:
-- Need a spread plan to assign each group member to something to do and keep track of progress.
-- Add more detail to our UI mock-up.
-- On wiki have links to what we need to hand in (Figma link)
+- Need a spread plan to assign each group member to something to do and keep track of progress. (Sprint plan)
+- Add more detail to our UI mock-up. (color requirements)
+- On wiki have links to what we need to hand in (Figma photo not link)
 
 ## Next Steps:
 
