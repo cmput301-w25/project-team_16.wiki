@@ -1,5 +1,5 @@
 ## UI Mockups
-![](https://imgur.com/a/JXV4FlJ)
+![](https://i.imgur.com/MJX766k.png)
 ---
 
 ## Storyboard Sequence
