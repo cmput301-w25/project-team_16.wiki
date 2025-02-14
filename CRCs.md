@@ -174,6 +174,16 @@ Google Maps services API can be added using Gradle https://github.com/googlemaps
 | - Responsibility 2 | - Collaborator 2 |
 | - Responsibility 3 | - Collaborator 3 |
 
+## AuthService
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Handle authentication. | - FirebaseDB |
+| - Manage user sessions. | - UserProfile |
+| - Handle password reset. | |
+| - Verify email. | |
+| - Manage account deletion. | |
+
 ## LocationService
 
 | Responsibilities | Collaborators |
