@@ -115,6 +115,7 @@
 | - Display mood events on a Google Map with location markers. | - FirebaseDB |
 | - Allow users to filter mood events by proximity. | - LocationService |
 | - Fetch user’s current location. | - MoodEvent |
+
 Google Maps services API can be added using Gradle https://github.com/googlemaps/google-maps-services-java 
 
 ## ProfileView
