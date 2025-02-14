@@ -77,25 +77,25 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Use the current user's username to access their mood filter/s | - UserProfile |
-| - Update user's filter in order to solely display mood events that occurred within the past week | - MoodFilter |
-| - Update user's filter in order to solely display mood events that contain a specific emotional state | - MoodFilter |
-| - Update user's filter in order to solely display mood events that contain the keyword inside of the trigger | - MoodFilter |
-| - Retrieve mood events of followed users in reverse-chronological order | - FirebaseDB |
-| - Display recent mood events from followed users, based on the user’s edited filter properties and the retrieved data | - MoodArrayAdapter |
-| - Apply any mood filter changes to the database | - FirebaseDB |
+| - Use the current user's username to access their mood filter. | - UserProfile |
+| - Update user's filter in order to solely display mood events that occurred within the past week. | - MoodFilter |
+| - Update user's filter in order to solely display mood events that contain a specific emotional state. | - MoodFilter |
+| - Update user's filter in order to solely display mood events that contain the keyword inside of the trigger. | - MoodFilter |
+| - Retrieve mood events of followed users in reverse-chronological order. | - FirebaseDB |
+| - Display recent mood events from followed users, based on the user’s edited filter properties and the retrieved data. | - MoodArrayAdapter |
+| - Apply any mood filter changes to the database. | - FirebaseDB |
 
 ## SearchUsersView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Retrieve other users from the database to display and recommend to the current user | - FirebaseDB |
-| - Retrieve users with usernames that contain the search keyword/characters | - FirebaseDB |
-| - Display these users| - UserProfile |
-| - Update the user’s list of pending follow requests when the follow button is clicked, as well as the pending requests list of the user who was requested to be followed | - UserProfile |
-| - Update a user’s list of followers when the unfollow button is clicked, as well as the unfollowed user's following list | - UserProfile |
-| - Save any changes to any user to the database | - FirebaseDB |
-| - Create a new view for a user's profile if the current user clicks on them | - ProfileView |
+| - Retrieve other users from the database to display and recommend to the current user. | - FirebaseDB |
+| - Retrieve users with usernames that contain the search keyword/characters. | - FirebaseDB |
+| - Display these users. | - UserProfile |
+| - Update the user’s list of pending follow requests when the follow button is clicked, as well as the pending requests list of the user who was requested to be followed. | - UserProfile |
+| - Update a user’s list of followers when the unfollow button is clicked, as well as the unfollowed user's following list. | - UserProfile |
+| - Save any changes to any user in the database. | - FirebaseDB |
+| - Create a new view for a user's profile if the current user clicks on them. | - ProfileView |
 
 ## AddMoodView
 
@@ -112,11 +112,12 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Display mood events on a Google Map with location markers. | - FirebaseDB |
-| - Allow users to filter mood events by proximity. | - LocationService |
-| - Fetch user’s current location. | - MoodEvent |
+| - Retrieve the user's followed mood event info (if not already) | - FirebaseDB |
+| - Sort and display mood events on a Google Map with location markers. | - MoodEvent |
+| - Alter the amount of mood events displayed on the map, depending on mood event proximity. | - LocationService |
+| - Fetch the user’s current location. | - MoodEvent |
 
-Google Maps services API can be added using Gradle https://github.com/googlemaps/google-maps-services-java 
+Google Maps services API can be added using Gradle: https://github.com/googlemaps/google-maps-services-java 
 
 ## ProfileView
 
