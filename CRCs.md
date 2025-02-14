@@ -4,35 +4,72 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Store mood event data (emotion, timestamp, location, etc.). | - LocationService |
+| - Convert between Firebase and local storage formats. | - ImageUploader |
+| - Handle privacy/visibility logic. | - MoodHistory |
+| - Manage tags and media attachments. | - PersonalMoodHistory |
+
+## MoodHistory
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Fetch and cache mood events from Firebase. | - FirebaseDB |
+| - Filter and search mood events. | - MoodEvent |
+| - Handle feed queries (following, nearby). | - MoodFilter |
+| - Manage event subscriptions. | |
+
+## PersonalMoodHistory
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Manage offline access to user's mood events. | - MoodHistory (parent) |
+| - Handle local storage of events. | - LocalStorage |
+| - Track pending changes. | - MoodEvent |
+| - Sync with Firebase when online. | - FirebaseDB |
+| - Override read operations for local data. | |
 
 ## UserProfile
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Manage user data and settings. | - PersonalMoodHistory |
+| - Handle follow relationships. | - FirebaseDB |
+| - Manage personal mood history. | - AuthService |
+| - Handle profile updates. | |
+| - Manage blocked users. | |
 
 ## MoodFilter
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Filter mood events by various criteria. | - MoodEvent |
+| - Handle time-based filtering. | - MoodHistory |
+| - Filter by emotions. | - PersonalMoodHistory |
+| - Filter by keywords. | |
+| - Handle location-based filtering. | |
 
-# Firebase Database
+# Firebase Database and Local Storage
 
 ## FirebaseDB
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Handle all Firebase interactions. | - AuthService |
+| - Manage offline persistence. | - MoodEvent |
+| - Handle CRUD operations. | - UserProfile |
+| - Manage subscriptions. | |
+| - Handle batch operations. | |
+
+## LocalStorage
+
+| Responsibilities | Collaborators |
+|------------------|--------------|
+| - Manage IndexedDB operations. | - PersonalMoodHistory |
+| - Store current user's mood events. | - MoodEvent |
+| - Store pending changes. | |
+| - Handle data persistence. | |
+| - Clear local data when needed. | |
+
 
 # UI Views
 
@@ -75,49 +112,47 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Display mood events on a Google Map with location markers. | - FirebaseDB |
+| - Allow users to filter mood events by proximity. | - LocationService |
+| - Fetch user’s current location. | - MoodEvent |
+Google Maps services API can be added using Gradle https://github.com/googlemaps/google-maps-services-java 
 
 ## ProfileView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Fetch and display a user's profile information. | - FirebaseDB |
+| - Show the user’s mood history. | - MoodFilter |
+| - Allow follow/unfollow actions. | - MoodArrayAdapter |
 
 ## AddPhotoDialog
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Allow users to choose an image from Gallery, Camera, or remove an existing image. | - AddMoodView |
+| - Return the selected image to AddMoodView. | - ImageUploader |
 
 ## LoginView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Allow users to sign in using email and password. | - FirebaseDB |
+| - Validate login credentials. | - SignUpView |
+| - Redirect to password reset if needed. | - ResetPasswordView |
 
 ## SignUpView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Allow new users to create an account. | - FirebaseDB |
+| - Validate input fields (email, password). | - LoginView |
 
 ## ResetPasswordView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Allow users to reset their password. | - FirebaseDB |
+| - Send a password reset email. | - LoginView |
 
 # UI Components
 
@@ -125,9 +160,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Display a list of mood events in a structured format. | - FeedView |
+| - Format mood event attributes for the UI. | - ProfileView |
+| - Manage UI updates when mood data changes. | - MoodEvent |
+| - Save any changes to the to the database | - FirebaseDB |
 
 ## ImageUploader
 
