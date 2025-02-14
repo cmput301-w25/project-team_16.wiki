@@ -89,7 +89,7 @@
 | - Retrieve other users from the database to display and recommend to the current user. | - FirebaseDB |
 | - Retrieve and display users with usernames that contain the search keyword/characters. | - FirebaseDB |
 | - Update the user’s list of pending follow requests when the follow button is clicked | - UserProfile |
-| - Update a user’s list of followers when the unfollow button is clicked | - UserProfile |
+| - Update the user’s followed list when the unfollow button is clicked | - UserProfile |
 | - Save any changes to users interacted with (followed, unfollowed) through the database | - FirebaseDB |
 | - Go to another user's profile if the current user clicks on them. | - ProfileView |
 
@@ -110,7 +110,7 @@
 | - Retrieve the mood events from followed users. | - FirebaseDB |
 | - Sort and display mood events on a Google Map with location markers. | - MoodEvent |
 | - Alter the amount of mood events displayed on the map, depending on mood event proximity. | - LocationService |
-| - Fetch the user’s current location. | - MoodEvent |
+| - Fetch the user’s current location. | - UserProfile |
 
 Google Maps services API can be added using Gradle: https://github.com/googlemaps/google-maps-services-java 
 
@@ -178,9 +178,9 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 |------------------|--------------|
 | - Handle user login. | - FirebaseDB |
 | - Manage user sessions. | - UserProfile |
-| - Handle password reset. | |
-| - Verify email. | |
-| - Manage account deletion. | |
+| - Manage account deletion. | - FirebaseDB |
+| - Handle password reset. | - FirebaseDB |
+| - Verify email. | - FirebaseDB |
 
 ## LocationService
 
