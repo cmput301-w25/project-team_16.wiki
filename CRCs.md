@@ -78,24 +78,21 @@
 | Responsibilities | Collaborators |
 |------------------|--------------|
 | - Use the current user's username to access their mood filter. | - UserProfile |
-| - Update user's filter in order to solely display mood events that occurred within the past week. | - MoodFilter |
-| - Update user's filter in order to solely display mood events that contain a specific emotional state. | - MoodFilter |
-| - Update user's filter in order to solely display mood events that contain the keyword inside of the trigger. | - MoodFilter |
-| - Retrieve mood events of followed users in reverse-chronological order. | - FirebaseDB |
-| - Display recent mood events from followed users, based on the user’s edited filter properties and the retrieved data. | - MoodArrayAdapter |
-| - Apply any mood filter changes to the database. | - FirebaseDB |
+| - Update the user's filter when prompted to display mood events that occurred within the past week, contain a specific keyword, or contain a specific emotion. | - MoodFilter |
+| - Retrieve mood events of followed users based on the filter in reverse-chronological order. | - MoodHistory |
+| - Display mood event to feed based on the filter. | - MoodArrayAdapter |
+| - Permanently apply any mood filter changes to the database. | - PersonalMoodHistory |
 
 ## SearchUsersView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
 | - Retrieve other users from the database to display and recommend to the current user. | - FirebaseDB |
-| - Retrieve users with usernames that contain the search keyword/characters. | - FirebaseDB |
-| - Display these users. | - UserProfile |
-| - Update the user’s list of pending follow requests when the follow button is clicked, as well as the pending requests list of the user who was requested to be followed. | - UserProfile |
-| - Update a user’s list of followers when the unfollow button is clicked, as well as the unfollowed user's following list. | - UserProfile |
-| - Save any changes to any user in the database. | - FirebaseDB |
-| - Create a new view for a user's profile if the current user clicks on them. | - ProfileView |
+| - Retrieve and display users with usernames that contain the search keyword/characters. | - FirebaseDB |
+| - Update the user’s list of pending follow requests when the follow button is clicked | - UserProfile |
+| - Update a user’s list of followers when the unfollow button is clicked | - UserProfile |
+| - Save any changes to users interacted with (followed, unfollowed) through the database | - FirebaseDB |
+| - Go to another user's profile if the current user clicks on them. | - ProfileView |
 
 ## AddMoodView
 
@@ -104,7 +101,7 @@
 | - Set the new mood event’s emotional state, trigger, and social setting | - MoodEvent |
 | - Optionally set the new mood event’s photo | - AddPhotoDialogue |
 | - Optionally set the new mood event’s location | - LocationService |
-| - Save the new mood event to the user’s mood history when the save button is clicked | - UserProfile |
+| - Save the new mood event to the user’s mood history when the save button is clicked | - PersonalMoodHistory |
 | - For any user following the current one, update their feeds to show the new mood event by editing/adding the appropriate documents into the database | - FirebaseDB |
 
 
@@ -112,7 +109,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Retrieve the user's followed mood event info (if not already) | - FirebaseDB |
+| - Retrieve the mood events from followed users. | - FirebaseDB |
 | - Sort and display mood events on a Google Map with location markers. | - MoodEvent |
 | - Alter the amount of mood events displayed on the map, depending on mood event proximity. | - LocationService |
 | - Fetch the user’s current location. | - MoodEvent |
@@ -171,10 +168,11 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Prompt user to select an image with an acceptable type (png/jpg/etc) and dimensions from device ||
-| - Store image and reference to image to database (the images itself will most likely need to be stored separate from mood event info, meaning we may need references) | - FirebaseDB |
-| - Store image reference to the mood event | - MoodEvent |
-| - Store reference to this image in appropriate documents in database | - FirebaseDB |
+| - Handle image uploads. | - MoodEvent |
+| - Manage upload progress. | - FirebaseDB |
+| - Generate thumbnails. | |
+| - Compress images. | |
+| - Delete images. | |
 
 ## AuthService
 
@@ -192,19 +190,10 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 |------------------|--------------|
 | - Get a user's current location | - UserProfile |
 | - Calculate the distance between a user's location and a mood event or multiple mood events. | - MoodEvent |
-| - Store location data in appropriate database where and when needed | - FirebaseDB |
+| - Store location data in appropriate place in database where and when needed | - FirebaseDB |
 | - Geocode locations (such as longitude and latitude, or another method) ||
 
 
-# Misc
-
-## DateUtils (might not need this)
-
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
 
 
 
