@@ -77,10 +77,9 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Use the current user's username to access their mood filter. | - UserProfile |
-| - Update the user's filter when prompted to display mood events that occurred within the past week, contain a specific keyword, or contain a specific emotion. | - MoodFilter |
+| - Update the user's filter settings when prompted. | - MoodFilter |
 | - Retrieve mood events of followed users based on the filter in reverse-chronological order. | - MoodHistory |
-| - Display mood event to feed based on the filter. | - MoodArrayAdapter |
+| - Display mood events to feed based on the filter. | - MoodArrayAdapter |
 | - Permanently apply any mood filter changes to the database. | - PersonalMoodHistory |
 
 ## SearchUsersView
@@ -103,7 +102,6 @@
 | - Optionally set the new mood event’s location | - LocationService |
 | - Save the new mood event to the user’s mood history when the save button is clicked | - PersonalMoodHistory |
 | - For any user following the current one, update their feeds to show the new mood event by editing/adding the appropriate documents into the database | - FirebaseDB |
-
 
 ## MapView
 
@@ -178,7 +176,7 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Handle authentication. | - FirebaseDB |
+| - Handle user login. | - FirebaseDB |
 | - Manage user sessions. | - UserProfile |
 | - Handle password reset. | |
 | - Verify email. | |
@@ -189,7 +187,7 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 | Responsibilities | Collaborators |
 |------------------|--------------|
 | - Get a user's current location | - UserProfile |
-| - Calculate the distance between a user's location and a mood event or multiple mood events. | - MoodEvent |
+| - Calculate the distance between a user's location and a mood event. | - MoodEvent |
 | - Store location data in appropriate place in database where and when needed | - FirebaseDB |
 | - Geocode locations (such as longitude and latitude, or another method) ||
 
