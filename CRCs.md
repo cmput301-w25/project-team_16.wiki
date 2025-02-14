@@ -171,9 +171,10 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Prompt user to select an image with an acceptable type (png/jpg/etc) and dimensions from device ||
+| - Store image and reference to image to database (the images itself will most likely need to be stored separate from mood event info, meaning we may need references) | - FirebaseDB |
+| - Store image reference to the mood event | - MoodEvent |
+| - Store reference to this image in appropriate documents in database | - FirebaseDB |
 
 ## AuthService
 
