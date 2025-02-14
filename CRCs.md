@@ -189,9 +189,11 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Responsibility 1 | - Collaborator 1 |
-| - Responsibility 2 | - Collaborator 2 |
-| - Responsibility 3 | - Collaborator 3 |
+| - Get a user's current location | - UserProfile |
+| - Calculate the distance between a user's location and a mood event or multiple mood events. | - MoodEvent |
+| - Store location data in appropriate database where and when needed | - FirebaseDB |
+| - Geocode locations (such as longitude and latitude, or another method) ||
+
 
 # Misc
 
