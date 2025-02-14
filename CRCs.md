@@ -88,29 +88,30 @@
 |------------------|--------------|
 | - Retrieve other users from the database to display and recommend to the current user. | - FirebaseDB |
 | - Retrieve and display users with usernames that contain the search keyword/characters. | - FirebaseDB |
-| - Update the user’s list of pending follow requests when the follow button is clicked | - UserProfile |
-| - Update the user’s followed list when the unfollow button is clicked | - UserProfile |
-| - Save any changes to users interacted with (followed, unfollowed) through the database | - FirebaseDB |
+| - Update the user’s list of pending follow requests when the follow button is clicked. | - UserProfile |
+| - Update the user’s followed list when the unfollow button is clicked. | - UserProfile |
+| - Save any changes to users interacted with (followed, unfollowed) through the database. | - FirebaseDB |
 | - Go to another user's profile if the current user clicks on them. | - ProfileView |
 
 ## AddMoodView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Set the new mood event’s emotional state, trigger, and social setting | - MoodEvent |
-| - Optionally set the new mood event’s photo | - AddPhotoDialogue |
-| - Optionally set the new mood event’s location | - LocationService |
-| - Save the new mood event to the user’s mood history when the save button is clicked | - PersonalMoodHistory |
-| - For any user following the current one, update their feeds to show the new mood event by editing/adding the appropriate documents into the database | - FirebaseDB |
+| - Set the new mood event’s emotional state, trigger, and social setting. | - MoodEvent |
+| - Optionally set the new mood event’s photo. | - AddPhotoDialogue |
+| - Optionally set the location of the new mood event. | - LocationService |
+| - Save the new mood event to the user’s mood history when the save button is clicked. | - PersonalMoodHistory |
+| - For any user following the current one, update their feeds to show the new mood event by editing/adding the appropriate documents into the database. | - FirebaseDB |
 
 ## MapView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Retrieve the mood events from followed users. | - FirebaseDB |
+| - Retrieve the mood events from followed users. | - MoodHistory |
 | - Sort and display mood events on a Google Map with location markers. | - MoodEvent |
-| - Alter the amount of mood events displayed on the map, depending on mood event proximity. | - LocationService |
 | - Fetch the user’s current location. | - UserProfile |
+| - Alter the amount of mood events displayed on the map, depending on mood event proximity. | - LocationService |
+| - Display summarized contents of visible mood events in a list under the map. | - MoodEvent |
 
 Google Maps services API can be added using Gradle: https://github.com/googlemaps/google-maps-services-java 
 
@@ -118,9 +119,12 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Fetch and display a user's profile information. | - FirebaseDB |
-| - Show the user’s mood history. | - MoodFilter |
-| - Allow follow/unfollow actions. | - MoodArrayAdapter |
+| - Fetch and display the user's own profile information. | - UserProfile |
+| - Show the user’s own mood history. | - PersonalMoodHistory |
+| - Provide the means to edit their profile (using fragments, etc). | - UserProfile |
+| - Fetch and display another user's profile information. | - FirebaseDB |
+| - Show another user’s mood history. | - FirebaseDB |
+| - Provide the means to follow/unfollow another user. | - FirebaseDB |
 
 ## AddPhotoDialog
 
@@ -133,23 +137,24 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Allow users to sign in using email and password. | - FirebaseDB |
-| - Validate login credentials. | - SignUpView |
+| - Allow users to sign in using their email and password. | - FirebaseDB |
+| - Retrieve and validate login credentials. | - SignUpView |
 | - Redirect to password reset if needed. | - ResetPasswordView |
 
 ## SignUpView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Allow new users to create an account. | - FirebaseDB |
-| - Validate input fields (email, password). | - LoginView |
+| - Allow new users to create an account by adding their entered credentials into the database. | - FirebaseDB |
+| - Input validation for email, password, and username based on specific guidelines. | - LoginView |
 
 ## ResetPasswordView
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Allow users to reset their password. | - FirebaseDB |
-| - Send a password reset email. | - LoginView |
+| - Send a password reset email with a randomly generated verification number. | - LoginView |
+| - Validate the verification number. | - LoginView |
+| - Allow users to reset their password after validation (using a fragment, making invisible TextViews visible, etc). | - FirebaseDB |
 
 # UI Components
 
@@ -166,30 +171,31 @@ Google Maps services API can be added using Gradle: https://github.com/googlemap
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Handle image uploads. | - MoodEvent |
-| - Manage upload progress. | - FirebaseDB |
-| - Generate thumbnails. | |
+| - Upload an image given by the user when prompted. | - MoodEvent |
+| - Generate and return usable thumbnails from images when an event needs to be displayed. | - MoodEvent |
 | - Compress images. | |
-| - Delete images. | |
+| - Store compressed images in the appropriate location in the database. | - FirebaseDB |
+| - Manage upload progress of images. | - FirebaseDB |
+| - Delete images. | - FirebaseDB |
 
 ## AuthService
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Handle user login. | - FirebaseDB |
-| - Manage user sessions. | - UserProfile |
-| - Manage account deletion. | - FirebaseDB |
-| - Handle password reset. | - FirebaseDB |
-| - Verify email. | - FirebaseDB |
+| - Handles user logins. | - FirebaseDB |
+| - Manages user sessions. | - UserProfile |
+| - Manages user account deletions. | - FirebaseDB |
+| - Handles user password resets. | - FirebaseDB |
+| - Handles user email verification process. | - FirebaseDB |
 
 ## LocationService
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Get a user's current location | - UserProfile |
+| - Get a user's current location. | - UserProfile |
 | - Calculate the distance between a user's location and a mood event. | - MoodEvent |
-| - Store location data in appropriate place in database where and when needed | - FirebaseDB |
-| - Geocode locations (such as longitude and latitude, or another method) ||
+| - Store location data in the appropriate place in the database where and when needed. | - FirebaseDB |
+| - Geocode locations (such as longitude and latitude, or another method). | |
 
 
 
