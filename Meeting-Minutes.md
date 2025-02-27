@@ -49,3 +49,25 @@ Suggestions from Sam:
 - Each member needs to have an idea of what they will start coding for project part 3.
 
 
+# Fourth Meeting Notes
+**Date:** Tue Feb 25th, 2025
+**Attendees:** 4/6 members attended  
+**Topic:** Review project part 2 feedback and discuss project part 3.
+
+## Discussion Summary:
+
+### Key Deliverables:  
+
+Suggestions from Sam:
+- Review feedback from Sams's branch - has information on what we did for the project part 2.
+- Have to assign the checkpoints (40%) to be done by March 7th.
+- Create a shared doc of our plan to stay organized.
+
+## Next steps: 
+- Need a spread plan to assign each group member something to do - Need by Tuesday so Sam can review.
+- First Steps: Create a Firebase database to start taking in entries.
+- Then we can start allocating tasks such as starting with the user login / sign-up menu and so on.
+
+
+
+
