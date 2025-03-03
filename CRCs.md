@@ -4,7 +4,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Store mood event data (emotion, timestamp, location, etc.). | - LocationService |
+| - Store mood event data (emotion, timestamp, location, amount of people, and image file name). | - LocationService |
 | - Convert between Firebase and local storage formats. | - ImageUploader |
 | - Handle privacy/visibility logic. | - MoodHistory |
 | - Manage tags and media attachments. | - PersonalMoodHistory |
@@ -16,7 +16,6 @@
 | - Fetch and cache mood events from Firebase. | - FirebaseDB |
 | - Filter and search mood events. | - MoodEvent |
 | - Handle feed queries (following, nearby). | - MoodFilter |
-| - Manage event subscriptions. | |
 
 ## PersonalMoodHistory
 
@@ -57,7 +56,6 @@
 | - Handle all Firebase interactions. | - AuthService |
 | - Manage offline persistence. | - MoodEvent |
 | - Handle CRUD operations. | - UserProfile |
-| - Manage subscriptions. | |
 | - Handle batch operations. | |
 
 ## LocalStorage
