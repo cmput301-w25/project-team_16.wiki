@@ -69,5 +69,30 @@ Suggestions from Sam:
 - Then we can start allocating tasks such as starting with the user login / sign-up menu and so on.
 
 
+# Fifth Meeting Notes
+**Date:** Tue March 4th, 2025
+**Attendees:** 6/6 members attended  
+**Topic:** Project Part 3 Checkin and Requirement Verification.  
+And Project Part 3 Team Planning.
+
+## Discussion Summary:
+
+### Key Deliverables: 
+Suggestions from Sam:
+- Arrows Labeled what they do in Figma.
+- Every Class in the project needs a comment on what it does.
+- At least 10 Unit tests for the halfway checkpoint.
+- Update the progress for each user story in the backlog.
+- Allowed to change the UI mockup if we decide to change the design.
+- Everything contained on GitHub. 
+- UML by the submission of part 3. 
+
+### Next Steps:
+- Need sprint plan completed.
+- Completion of Project Part 3 with everyone completing their part.
+- Demo what we have next Tuesday (Project Part 3).
+ 
+
+
 
 
