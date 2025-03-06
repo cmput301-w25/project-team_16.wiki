@@ -58,17 +58,6 @@
 | - Handle CRUD operations. | - UserProfile |
 | - Handle batch operations. | |
 
-## LocalStorage
-
-| Responsibilities | Collaborators |
-|------------------|--------------|
-| - Manage IndexedDB operations. | - PersonalMoodHistory |
-| - Store current user's mood events. | - MoodEvent |
-| - Store pending changes. | |
-| - Handle data persistence. | |
-| - Clear local data when needed. | |
-
-
 # UI Views
 
 ## FeedView
