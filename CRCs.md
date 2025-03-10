@@ -4,18 +4,18 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Store mood event data (emotion, timestamp, location, amount of people, and image file name). | - LocationService |
-| - Convert between Firebase and local storage formats. | - ImageUploader |
-| - Handle privacy/visibility logic. | - MoodHistory |
-| - Manage tags and media attachments. | - PersonalMoodHistory |
+| - Store mood event data including emotion, timestamp, location, social context, and media attachments. | - LocationService, ImageUploader |
+| - Convert between Firebase and local storage formats. | - FirebaseDB |
+| -  Enforce privacy and visibility rules. | - PersonalMoodHistory, MoodHistory |
+| - Manage tags and media attachments. | - MoodFilter |
 
 ## MoodHistory
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
 | - Fetch and cache mood events from Firebase. | - FirebaseDB |
-| - Filter and search mood events. | - MoodEvent |
-| - Handle feed queries (following, nearby). | - MoodFilter |
+| - Filter and search mood events. | - MoodEvent, MoodFilter |
+| - Provide feed queries (e.g., for following users’ events or nearby events). | - FeedView |
 
 ## PersonalMoodHistory
 
@@ -53,10 +53,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|--------------|
-| - Handle all Firebase interactions. | - AuthService |
-| - Manage offline persistence. | - MoodEvent |
-| - Handle CRUD operations. | - UserProfile |
-| - Handle batch operations. | |
+| - Handle all Firebase interactions including CRUD and batch operations. | - AuthService, UserProfile |
+| - Manage offline persistence. | - MoodEvent, PersonalMoodHistory |
+| -  Execute database queries and updates. | - MoodHistory, ProfileView |
+
 
 # UI Views
 
