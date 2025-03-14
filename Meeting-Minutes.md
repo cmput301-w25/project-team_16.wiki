@@ -104,6 +104,8 @@ And Project Part 4 Team Planning.
 - Explained app functionalities during Demo.
 - Discussed WOW factor possibilites
 Suggestions from Sam:
+Add instruction page for users, as logging into an empty feed could be confusing.
+Change tool bars so that there are details on it.
 Examples for wow factor: Dashboard, Computer Vision, "Therapy recommendation" for users based on moods.
 We may implement spotify playlist recommendation based on a users moods.
 - Next week more in depth demo, need about 80% of the project completed to present to Sam
