@@ -102,7 +102,8 @@ And Project Part 4 Team Planning.
 
 ### Key Deliverables: 
 - Explained app functionalities during Demo.
-- Discussed WOW factor possibilites
+- Discussed WOW factor possibilites. 
+
 Suggestions from Sam:
 - Add instruction page for users, as logging into an empty feed could be confusing.  
 - Change tool bars so that there are details on it.  
