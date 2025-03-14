@@ -92,7 +92,7 @@ Suggestions from Sam:
 - Completion of Project Part 3 with everyone completing their part.
 - Demo what we have next Tuesday (Project Part 3).
 
-# Fourth Meeting Notes
+# Meeting number 6
 **Date:** Tue Feb 25th, 2025
 **Attendees:** 4/6 members attended  
 **Topic:** Review project part 2 feedback and discuss project part 3.
@@ -112,7 +112,7 @@ Suggestions from Sam:
 - Then we can start allocating tasks such as starting with the user login / sign-up menu and so on.
 
 
-# Meeting Number 6
+# Meeting Number 7
 **Date:** Tue March 11th, 2025
 **Attendees:** 6/6 members attended  
 **Topic:** Half-Way CheckPoint Demo
