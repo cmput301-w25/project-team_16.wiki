@@ -115,6 +115,33 @@ Suggestions from Sam:
 - Fill out sprint plan so each member is assigned a User story to work on
 - Demo on Tuesday March 18th
 - Decide on wow factor
+
+# Meeting Number 7
+**Date:** Tue March 18th, 2025
+**Attendees:** 6/6 members attended  
+**Topic:** General team meeting
+Project Part 4 Planning.
+
+## Discussion Summary:
+
+### Key Deliverables: 
+- Wow Factor: Further discussed the Spotify playlist/song recommendation based on mood.
+- Could be the most active mood for the week. 
+Suggestions from Sam:
+-Recommend songs to elevate mood.
+-Angry songs -> Happy / Calm songs 
+-Every user can get there mental health score checked
+- Dont relies on external API - which could make it easier
+-Based on the data we get to make it more efficient 
+-Create infirmation based on the data we get from the user
+-Could have a dashboard 
+-Spotify API / youtube music
+-Not continuous - button clicked - so we don't need to use so much API usage 
+
+### Next Steps:
+- Fill out the sprint plan so each member is assigned a User story to work on
+- Demo on Tuesday, March 25th
+- Decide/plan out on wow factor
  
 
 
