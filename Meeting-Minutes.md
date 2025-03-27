@@ -144,6 +144,23 @@ Suggestions from Sam:
 - Decide/plan out on wow factor
  
 
+# Meeting Number 8
+**Date:** Tue March 25th, 2025
+**Attendees:** 6/6 members attended  
+**Topic:** General team meeting - Practice Demo
+Project Part 4 Planning.
 
+## Discussion Summary:
+
+### Key Deliverables: 
+- Practiced doing a demo of what we currently have for the app.
+Suggestions from Sam:
+- Need to have a script for the demo to make it go more smooth.
+- Slight changes on the edit profile page.
+
+### Next Steps:
+- Finish all the app functionalities
+- Practice Demo - Presentation on Tuesday April 1st
+- Write all unit test.
 
 
